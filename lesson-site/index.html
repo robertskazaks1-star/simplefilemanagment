@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Your Stuff, Sorted</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="module" src="assets/js/script.js"></script>
+</head>
+<body>
+  <h1 id="greeting"></h1>
+
+  <div class="action-buttons">
+    <button onclick="openCreateFolderModal()">+ New Folder</button>
+    <button onclick="openResetModal()">🧹 Clear Everything</button>
+    <button id="logoutBtn" class="hidden" onclick="logout()">🚪 Log Out</button>
+  </div>
+
+  <input type="file" id="thumbnailInput" accept="image/*" style="display:none">
+  <div id="buttonContainer"></div>
+
+  <!-- Modals -->
+  <div id="overlay" class="overlay hidden"></div>
+
+  <div id="loginModal" class="modal hidden">
+    <h3>Welcome 👋</h3>
+    <input type="email" id="emailInput" placeholder="Email">
+    <input type="password" id="passwordInput" placeholder="Password">
+    <div class="modal-actions">
+      <button onclick="login()">Log In</button>
+      <button onclick="signup()">Sign Up</button>
+      <button onclick="loginWithGoogle()">Log In with Google</button>
+      <button onclick="loginWithApple()">Log In with Apple</button>
+    </div>
+  </div>
+
+  <div id="createModal" class="modal hidden">
+    <h3>Give your folder a name</h3>
+    <input type="text" id="folderNameInput" placeholder="e.g. Math Notes">
+    <div class="modal-actions">
+      <button onclick="confirmCreateFolder()">Save it</button>
+    </div>
+  </div>
+
+  <div id="resetModal" class="modal hidden">
+    <h3>Heads up! ⚠️</h3>
+    <p>This will wipe all your folders, files, and name. Want to start fresh?</p>
+    <div class="modal-actions">
+      <button onclick="confirmReset()">Yep, reset</button>
+      <button onclick="closeModals()">Nope, go back</button>
+    </div>
+  </div>
+</body>
+</html>

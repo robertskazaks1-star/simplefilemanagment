@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Folder: <span id="subjectTitle"></span></title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <h2 id="subjectTitle"></h2>
+
+  <div class="action-buttons">
+    <button onclick="triggerFileUpload()">+ Add Files</button>
+  </div>
+
+  <input type="file" id="fileInput" multiple style="display:none">
+  <ul id="fileList" class="file-list"></ul>
+
+  <button id="backBtn" onclick="goBack()">← Back</button>
+
+  <script src="assets/js/subject.js"></script>
+</body>
+</html>
